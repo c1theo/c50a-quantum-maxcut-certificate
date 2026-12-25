@@ -95,7 +95,7 @@ python3 -B crosscheck_mpmath_80.py
 
 | File | SHA-256 |
 | --- | --- |
-| `cert_c50a_col2026.json` | `9100c8729283acdfc8e2b99eff7b07eeb7429887230bbb49f7cef3c4da48f811` |
+| `cert_c50a_col2026.json` | `62cca2792ba2d64e9366657d2bef3ac59515dd33a0b65b4c4cf614735b59abac` |
 | `verify_c50a_v1.py` | `0467fc8596307d90c087eb64d2da8203518567f23db010fd2222fc79a19f6672` |
 | `verify_c50a_v2.py` | `6ff227f5439657ac479636a7b8b59c894067bcc078b3eaa62ea2a8830543b596` |
 | `audit_verifiers_ast.py` | `552f7d61460b2f418458af543af0161d859639d5cffaa9d57d79d105bc4fcd16` |
